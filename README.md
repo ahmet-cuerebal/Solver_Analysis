@@ -1,7 +1,7 @@
 # Solver Performance Analysis: instances and results
 
 Data for the paper *Solver Performance Analysis: Two Case Studies Investigating the Time for Finding
-Optimal Solutions versus Proving Optimality* by Ahmet Cürebal and Stefan Voß (Journal of the Operational
+Optimal Solutions versus Proving Optimality* by Ahmet Cürebal and Stefan Voß (submitted to Journal of the Operational
 Research Society).
 
 ## Contents
