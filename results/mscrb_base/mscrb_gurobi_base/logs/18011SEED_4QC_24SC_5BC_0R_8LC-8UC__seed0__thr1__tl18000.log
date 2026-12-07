@@ -1,0 +1,97 @@
+
+Gurobi 13.0.3 (linux64, Python) logging started Wed Nov 18 10:22:18 2026
+
+Set parameter LogToConsole to value 0
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value [censored]
+Set parameter LogFile to value "/nfs/ssd2.0/uu/[censored]/[censored]/runs/Solver_Analysis_Revision/mscrb_base/mscrb_gurobi_base/logs/18011SEED_4QC_24SC_5BC_0R_8LC-8UC__seed0__thr1__tl18000.log"
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Set parameter Threads to value 1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 18000
+Set parameter MIPGap to value 1e-09
+Set parameter MIPGapAbs to value 1e-09
+Set parameter DisplayInterval to value 1
+Set parameter SoftMemLimit to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: AMD EPYC 9654 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 192 physical cores, 192 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  18000
+SoftMemLimit  3
+MIPGap  1e-09
+MIPGapAbs  1e-09
+DisplayInterval  1
+LogToConsole  0
+Threads  1
+
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Optimize a model with 3328 rows, 3104 columns and 14124 nonzeros (Min)
+Model fingerprint: 0x3a18de2b
+Model has 36 linear objective coefficients
+Variable types: 0 continuous, 3104 integer (2844 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+04]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [5e-01, 1e+04]
+
+Presolve removed 1397 rows and 464 columns
+Presolve time: 0.03s
+Presolved: 1931 rows, 2640 columns, 10623 nonzeros
+Variable types: 0 continuous, 2640 integer (2574 binary)
+
+Root relaxation: objective 1.960800e+04, 300 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 19608.0000    0   19          - 19608.0000      -     -    0s
+     0     0 19608.0000    0   19          - 19608.0000      -     -    0s
+     0     0 21086.5412    0   98          - 21086.5412      -     -    0s
+H    0     0                    25112.000000 21201.7487  15.6%     -    0s
+H    0     0                    24192.000000 21201.7487  12.4%     -    0s
+H    0     0                    23696.000000 21201.7487  10.5%     -    0s
+H    0     0                    22926.000000 21201.7487  7.52%     -    0s
+H    0     0                    22535.000000 21201.7487  5.92%     -    0s
+H    0     0                    22534.000000 21201.7487  5.91%     -    0s
+H    0     0                    22304.000000 21201.7487  4.94%     -    0s
+     0     0 21201.7487    0   96 22304.0000 21201.7487  4.94%     -    0s
+     0     0 21229.4972    0   85 22304.0000 21229.4972  4.82%     -    0s
+     0     0 21229.4972    0   81 22304.0000 21229.4972  4.82%     -    0s
+     0     0 21229.4972    0   76 22304.0000 21229.4972  4.82%     -    0s
+     0     0 21232.8836    0   76 22304.0000 21232.8836  4.80%     -    0s
+     0     0 21233.0494    0   79 22304.0000 21233.0494  4.80%     -    0s
+     0     0 21400.0000    0   60 22304.0000 21400.0000  4.05%     -    0s
+     0     0 21400.0000    0   65 22304.0000 21400.0000  4.05%     -    0s
+     0     0 21400.0000    0   95 22304.0000 21400.0000  4.05%     -    0s
+     0     0 21400.0000    0   82 22304.0000 21400.0000  4.05%     -    0s
+H    0     0                    22078.000000 21400.0000  3.07%     -    0s
+H    0     0                    21850.000000 21400.0000  2.06%     -    0s
+     0     0 21400.0000    0   86 21850.0000 21400.0000  2.06%     -    0s
+     0     0 21400.0000    0   91 21850.0000 21400.0000  2.06%     -    0s
+     0     0 21400.0000    0   87 21850.0000 21400.0000  2.06%     -    0s
+     0     0 21400.0000    0   93 21850.0000 21400.0000  2.06%     -    0s
+H    0     0                    21400.000000 21400.0000  0.00%     -    0s
+     0     0 21400.0000    0   92 21400.0000 21400.0000  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 3
+  Cover: 11
+  Implied bound: 19
+  Clique: 5
+  MIR: 13
+  RLT: 7
+  Relax-and-lift: 12
+  PSD: 4
+
+Explored 1 nodes (2026 simplex iterations) in 0.19 seconds (0.21 work units)
+Thread count was 1 (of 192 available processors)
+
+Solution count 10: 21400 21850 22078 ... 25112
+
+Optimal solution found (tolerance 1.00e-09)
+Best objective 2.140000000000e+04, best bound 2.140000000000e+04, gap 0.0000%

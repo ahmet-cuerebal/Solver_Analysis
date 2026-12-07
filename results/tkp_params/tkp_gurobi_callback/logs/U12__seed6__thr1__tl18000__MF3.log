@@ -1,0 +1,99 @@
+
+Gurobi 13.0.3 (linux64, Python) logging started Sun Nov 15 13:18:06 2026
+
+Set parameter LogToConsole to value 0
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value [censored]
+Set parameter LogFile to value "/nfs/ssd2.0/uu/[censored]/[censored]/runs/Solver_Analysis_Revision/tkp_params/tkp_gurobi_callback/logs/U12__seed6__thr1__tl18000__MF3.log"
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Set parameter Threads to value 1
+Set parameter Seed to value 6
+Set parameter TimeLimit to value 18000
+Set parameter MIPGap to value 1e-09
+Set parameter MIPGapAbs to value 1e-09
+Set parameter DisplayInterval to value 1
+Set parameter MIPFocus to value 3
+Set parameter SoftMemLimit to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: AMD EPYC 9654 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 192 physical cores, 192 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  18000
+SoftMemLimit  3
+MIPGap  1e-09
+MIPGapAbs  1e-09
+MIPFocus  3
+DisplayInterval  1
+LogToConsole  0
+Seed  6
+Threads  1
+
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Optimize a model with 640 rows, 1000 columns and 7093 nonzeros (Max)
+Model fingerprint: 0x5802bcc2
+Model has 1000 linear objective coefficients
+Variable types: 0 continuous, 1000 integer (1000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  Objective range  [1e+00, 1e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [5e+02, 5e+02]
+
+Found heuristic solution: objective 40599.000000
+Presolve removed 545 rows and 803 columns
+Presolve time: 0.04s
+Presolved: 95 rows, 197 columns, 1214 nonzeros
+Found heuristic solution: objective 44473.000000
+Variable types: 0 continuous, 197 integer (197 binary)
+Root relaxation presolved: 95 rows, 197 columns, 1214 nonzeros
+
+
+Root relaxation: objective 4.583532e+04, 62 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 45835.3197    0   24 44473.0000 45835.3197  3.06%     -    0s
+H    0     0                    44977.000000 45835.3197  1.91%     -    0s
+H    0     0                    45366.000000 45835.3197  1.03%     -    0s
+H    0     0                    45402.000000 45835.3197  0.95%     -    0s
+H    0     0                    45494.000000 45835.3197  0.75%     -    0s
+H    0     0                    45552.000000 45835.3197  0.62%     -    0s
+H    0     0                    45609.000000 45835.3197  0.50%     -    0s
+     0     0 45674.2151    0   33 45609.0000 45674.2151  0.14%     -    0s
+     0     0 45674.2151    0   33 45609.0000 45674.2151  0.14%     -    0s
+     0     0 45664.7319    0   23 45609.0000 45664.7319  0.12%     -    0s
+     0     0 45664.6626    0   24 45609.0000 45664.6626  0.12%     -    0s
+     0     0 45637.4665    0   35 45609.0000 45637.4665  0.06%     -    0s
+H    0     0                    45616.000000 45637.4665  0.05%     -    0s
+H    0     0                    45622.000000 45637.4665  0.03%     -    0s
+     0     0 45636.4821    0   18 45622.0000 45636.4821  0.03%     -    0s
+     0     0 45636.4581    0   17 45622.0000 45636.4581  0.03%     -    0s
+     0     0 45632.1975    0   23 45622.0000 45632.1975  0.02%     -    0s
+H    0     0                    45625.000000 45632.1975  0.02%     -    0s
+H    0     0                    45628.000000 45632.1975  0.01%     -    0s
+     0     0 45632.1975    0    7 45628.0000 45632.1975  0.01%     -    0s
+     0     0 45630.5750    0   21 45628.0000 45630.5750  0.01%     -    0s
+     0     0 45630.5750    0   21 45628.0000 45630.5750  0.01%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 7
+  Implied bound: 2
+  MIR: 8
+  Knapsack: 1
+  StrongCG: 1
+  Flow cover: 2
+
+Explored 1 nodes (313 simplex iterations) in 0.15 seconds (0.11 work units)
+Thread count was 1 (of 192 available processors)
+
+Solution count 10: 45628 45625 45622 ... 45366
+
+Optimal solution found (tolerance 1.00e-09)
+Best objective 4.562800000000e+04, best bound 4.562800000000e+04, gap 0.0000%
+
+User-callback calls 727, time in user-callback 0.00 sec

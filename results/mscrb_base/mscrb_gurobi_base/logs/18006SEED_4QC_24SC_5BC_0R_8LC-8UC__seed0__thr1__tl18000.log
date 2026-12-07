@@ -1,0 +1,83 @@
+
+Gurobi 13.0.3 (linux64, Python) logging started Wed Nov 18 10:20:50 2026
+
+Set parameter LogToConsole to value 0
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value [censored]
+Set parameter LogFile to value "/nfs/ssd2.0/uu/[censored]/[censored]/runs/Solver_Analysis_Revision/mscrb_base/mscrb_gurobi_base/logs/18006SEED_4QC_24SC_5BC_0R_8LC-8UC__seed0__thr1__tl18000.log"
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Set parameter Threads to value 1
+Set parameter Seed to value 0
+Set parameter TimeLimit to value 18000
+Set parameter MIPGap to value 1e-09
+Set parameter MIPGapAbs to value 1e-09
+Set parameter DisplayInterval to value 1
+Set parameter SoftMemLimit to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: AMD EPYC 9654 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 192 physical cores, 192 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  18000
+SoftMemLimit  3
+MIPGap  1e-09
+MIPGapAbs  1e-09
+DisplayInterval  1
+LogToConsole  0
+Threads  1
+
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Optimize a model with 3328 rows, 3104 columns and 14124 nonzeros (Min)
+Model fingerprint: 0x24f0629d
+Model has 36 linear objective coefficients
+Variable types: 0 continuous, 3104 integer (2844 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+04]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [5e-01, 1e+04]
+
+Presolve removed 1394 rows and 462 columns
+Presolve time: 0.03s
+Presolved: 1934 rows, 2642 columns, 10673 nonzeros
+Variable types: 0 continuous, 2642 integer (2575 binary)
+
+Root relaxation: objective 1.984100e+04, 282 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 19841.0000    0   12          - 19841.0000      -     -    0s
+H    0     0                    41912.000000 19841.0000  52.7%     -    0s
+H    0     0                    35582.000000 19841.0000  44.2%     -    0s
+H    0     0                    34617.000000 19841.0000  42.7%     -    0s
+H    0     0                    34317.000000 19841.0000  42.2%     -    0s
+H    0     0                    30965.000000 19841.0000  35.9%     -    0s
+     0     0 20006.6449    0   87 30965.0000 20006.6449  35.4%     -    0s
+     0     0 20006.6449    0   83 30965.0000 20006.6449  35.4%     -    0s
+H    0     0                    30231.000000 20552.5678  32.0%     -    0s
+H    0     0                    29886.000000 20552.5678  31.2%     -    0s
+H    0     0                    26023.000000 20552.5678  21.0%     -    0s
+H    0     0                    21927.000000 20552.5678  6.27%     -    0s
+H    0     0                    21089.000000 20552.5678  2.54%     -    0s
+     0     0 20667.0000    0   44 21089.0000 20667.0000  2.00%     -    0s
+     0     0 20667.0000    0   56 21089.0000 20667.0000  2.00%     -    0s
+     0     0 20667.0000    0   52 21089.0000 20667.0000  2.00%     -    0s
+H    0     0                    21037.000000 20667.0000  1.76%     -    0s
+H    0     0                    20826.000000 20667.0000  0.76%     -    0s
+     0     0 20682.0000    0   46 20826.0000 20682.0000  0.69%     -    0s
+     0     0 20682.0000    0   46 20826.0000 20682.0000  0.69%     -    0s
+     0     0 20682.0000    0   67 20826.0000 20682.0000  0.69%     -    0s
+     0     0 20682.0000    0   16 20826.0000 20682.0000  0.69%     -    0s
+H    0     0                    20682.000000 20682.0000  0.00%     -    0s
+     0     0 20682.0000    0   16 20682.0000 20682.0000  0.00%     -    0s
+
+Explored 1 nodes (2493 simplex iterations) in 0.30 seconds (0.32 work units)
+Thread count was 1 (of 192 available processors)
+
+Solution count 10: 20682 20826 20826 ... 30231
+
+Optimal solution found (tolerance 1.00e-09)
+Best objective 2.068200000000e+04, best bound 2.068200000000e+04, gap 0.0000%

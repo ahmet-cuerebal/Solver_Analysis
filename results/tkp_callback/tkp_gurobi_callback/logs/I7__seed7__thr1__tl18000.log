@@ -1,0 +1,76 @@
+
+Gurobi 13.0.3 (linux64, Python) logging started Sun Nov 15 00:03:58 2026
+
+Set parameter LogToConsole to value 0
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value [censored]
+Set parameter LogFile to value "/nfs/ssd2.0/uu/[censored]/[censored]/runs/Solver_Analysis_Revision/tkp_callback/tkp_gurobi_callback/logs/I7__seed7__thr1__tl18000.log"
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Set parameter Threads to value 1
+Set parameter Seed to value 7
+Set parameter TimeLimit to value 18000
+Set parameter MIPGap to value 1e-09
+Set parameter MIPGapAbs to value 1e-09
+Set parameter DisplayInterval to value 1
+Set parameter SoftMemLimit to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: AMD EPYC 9654 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 192 physical cores, 192 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  18000
+SoftMemLimit  3
+MIPGap  1e-09
+MIPGapAbs  1e-09
+DisplayInterval  1
+LogToConsole  0
+Seed  7
+Threads  1
+
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Optimize a model with 3456 rows, 3465 columns and 34560 nonzeros (Max)
+Model fingerprint: 0xe8a6ddf4
+Model has 3465 linear objective coefficients
+Variable types: 0 continuous, 3465 integer (3465 binary)
+Coefficient statistics:
+  Matrix range     [1e+01, 1e+02]
+  Objective range  [1e+01, 1e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+02, 1e+02]
+
+Found heuristic solution: objective 48999.000000
+Presolve removed 3420 rows and 3433 columns
+Presolve time: 0.83s
+Presolved: 36 rows, 32 columns, 162 nonzeros
+Found heuristic solution: objective 81447.000000
+Variable types: 0 continuous, 32 integer (32 binary)
+Found heuristic solution: objective 81648.000000
+
+Root relaxation: objective 8.176069e+04, 17 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 81760.6938    0   10 81648.0000 81760.6938  0.14%     -    0s
+H    0     0                    81679.000000 81760.6938  0.10%     -    0s
+H    0     0                    81688.000000 81760.6938  0.09%     -    0s
+H    0     0                    81690.000000 81760.6938  0.09%     -    0s
+     0     0 81704.1111    0    1 81690.0000 81704.1111  0.02%     -    0s
+     0     0 81696.6679    0    8 81690.0000 81696.6679  0.01%     -    0s
+
+Cutting planes:
+  Cover: 7
+  Clique: 2
+  Knapsack: 1
+
+Explored 1 nodes (35 simplex iterations) in 0.84 seconds (0.58 work units)
+Thread count was 1 (of 192 available processors)
+
+Solution count 6: 81690 81688 81679 ... 48999
+
+Optimal solution found (tolerance 1.00e-09)
+Best objective 8.169000000000e+04, best bound 8.169000000000e+04, gap 0.0000%
+
+User-callback calls 1002, time in user-callback 0.01 sec

@@ -1,0 +1,503 @@
+{
+ "format": "tkp-proof-time/20261110",
+ "script": "gurobi_tkp_callback_20261110.py",
+ "run_id": "I33__seed2__thr1__tl18000__H0",
+ "problem": "tkp",
+ "sense": "max",
+ "solver": "gurobi",
+ "variant": "callback",
+ "instance": "I33",
+ "instance_path": "/home/uu/[censored]/[censored]/projects/Solver_Analysis_Revision/instances/I33",
+ "n_vars": 6895,
+ "n_constrs": 2944,
+ "seed": 2,
+ "threads": 1,
+ "time_limit": 18000.0,
+ "heuristics": 0.0,
+ "mipfocus": null,
+ "mipgap": 1e-09,
+ "mipgap_abs": 1e-09,
+ "mem_limit_gb": 3.0,
+ "nodefile": null,
+ "started_at": "2026-11-15T13:12:41",
+ "machine": {
+  "cpu": "AMD EPYC 9654 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]",
+  "logical_cpus": 192,
+  "os": "Linux-6.6.159-rrz12-x86_64-with-glibc2.41",
+  "python": "3.10.16",
+  "scheduler": {
+   "SLURM_JOB_ID": "3159075",
+   "SLURM_ARRAY_JOB_ID": "3158370",
+   "SLURM_ARRAY_TASK_ID": "4",
+   "SLURMD_NODENAME": "n171",
+   "SLURM_CPUS_PER_TASK": "8"
+  },
+  "node": "n171"
+ },
+ "log_file": "../../../../../../nfs/ssd2.0/uu/[censored]/[censored]/runs/Solver_Analysis_Revision/tkp_params/tkp_gurobi_callback/logs/I33__seed2__thr1__tl18000__H0.log",
+ "sampling": {
+  "min_interval": 1.0,
+  "growth": 0.02,
+  "checkpoints": [
+   1800.0,
+   3600.0,
+   7200.0,
+   18000.0
+  ]
+ },
+ "heuristics_used": 0.0,
+ "mipfocus_used": 0,
+ "solver_version": "13.0.3",
+ "wall_time": 32.95733256894164,
+ "status": "OPTIMAL",
+ "status_code": 2,
+ "proven_optimal": true,
+ "runtime": 32.95531606674194,
+ "det_total": 26.1974910243877,
+ "nodes": 4362,
+ "iterations": 110088,
+ "solution_count": 8,
+ "objective": 111884.0,
+ "calc_objective": 111884,
+ "final_gap_pct": 0.0,
+ "best_bound": 111884.0,
+ "threads_used": 1,
+ "model_fingerprint": "0x4d744823",
+ "root_relaxation": 128360.9,
+ "presolve_removed": {
+  "rows": 168,
+  "cols": 1756
+ },
+ "events": [
+  {
+   "time": 3.582058906555176,
+   "det": 2.784891198350826,
+   "obj": 111206.0,
+   "calc_obj": 111206,
+   "bound": 112600.9792866222,
+   "gap_pct": 1.2544100917416308,
+   "nodes": 547,
+   "phase": "branch-and-bound",
+   "mechanism": "node",
+   "source": "callback"
+  },
+  {
+   "time": 15.775390863418579,
+   "det": 13.100522558786691,
+   "obj": 111846.0,
+   "calc_obj": 111846,
+   "bound": 111921.94756621275,
+   "gap_pct": 0.0679036945556851,
+   "nodes": 820,
+   "phase": "branch-and-bound",
+   "mechanism": "node",
+   "source": "callback"
+  },
+  {
+   "time": 16.658469915390015,
+   "det": 13.86623496637938,
+   "obj": 111849.99999999997,
+   "calc_obj": 111850,
+   "bound": 111921.0,
+   "gap_pct": 0.0634778721502272,
+   "nodes": 891,
+   "phase": "branch-and-bound",
+   "mechanism": "node",
+   "source": "callback"
+  },
+  {
+   "time": 20.247952938079834,
+   "det": 16.73244866875233,
+   "obj": 111857.99999999996,
+   "calc_obj": 111858,
+   "bound": 111915.94231672164,
+   "gap_pct": 0.051799886214386345,
+   "nodes": 1317,
+   "phase": "branch-and-bound",
+   "mechanism": "node",
+   "source": "callback"
+  },
+  {
+   "time": 25.41861891746521,
+   "det": 20.537143201571887,
+   "obj": 111864.99999999997,
+   "calc_obj": 111865,
+   "bound": 111903.94206735311,
+   "gap_pct": 0.03481166348110866,
+   "nodes": 2517,
+   "phase": "branch-and-bound",
+   "mechanism": "node",
+   "source": "callback"
+  },
+  {
+   "time": 27.765136003494263,
+   "det": 22.300510188075783,
+   "obj": 111877.99999999999,
+   "calc_obj": 111878,
+   "bound": 111900.89932016339,
+   "gap_pct": 0.02046811720213113,
+   "nodes": 3072,
+   "phase": "branch-and-bound",
+   "mechanism": "node",
+   "source": "callback"
+  },
+  {
+   "time": 27.90408492088318,
+   "det": 22.405420212006028,
+   "obj": 111880.99999999996,
+   "calc_obj": 111881,
+   "bound": 111900.0,
+   "gap_pct": 0.016982329439354012,
+   "nodes": 3107,
+   "phase": "branch-and-bound",
+   "mechanism": "node",
+   "source": "callback"
+  },
+  {
+   "time": 30.369778871536255,
+   "det": 24.203701811589966,
+   "obj": 111883.99999999994,
+   "calc_obj": 111884,
+   "bound": 111896.0,
+   "gap_pct": 0.010725394158287346,
+   "nodes": 3668,
+   "phase": "branch-and-bound",
+   "mechanism": "node",
+   "source": "callback"
+  }
+ ],
+ "samples": [
+  {
+   "time": 0.16028285026550293,
+   "type": "sample",
+   "incumbent": null,
+   "bound": 296336.0,
+   "gap_pct": null,
+   "nodes": 0,
+   "det": 0.21613624436480905
+  },
+  {
+   "time": 1.4806079864501953,
+   "type": "sample",
+   "incumbent": null,
+   "bound": 113136.99756907685,
+   "gap_pct": null,
+   "nodes": 0,
+   "det": 1.2616031461113077
+  },
+  {
+   "time": 2.4820408821105957,
+   "type": "sample",
+   "incumbent": null,
+   "bound": 112600.9792866222,
+   "gap_pct": null,
+   "nodes": 117,
+   "det": 2.007401920259792
+  },
+  {
+   "time": 3.4840738773345947,
+   "type": "sample",
+   "incumbent": null,
+   "bound": 112600.9792866222,
+   "gap_pct": null,
+   "nodes": 490,
+   "det": 2.7179532071699897
+  },
+  {
+   "time": 4.498153924942017,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 112596.0,
+   "gap_pct": 1.2499325575958131,
+   "nodes": 559,
+   "det": 3.6588990423946024
+  },
+  {
+   "time": 5.619503021240234,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 112293.0,
+   "gap_pct": 0.9774652446810423,
+   "nodes": 575,
+   "det": 4.626471120025874
+  },
+  {
+   "time": 6.62011194229126,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 112075.0,
+   "gap_pct": 0.7814326565113393,
+   "nodes": 594,
+   "det": 5.4874485095943815
+  },
+  {
+   "time": 7.709249973297119,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 111993.0,
+   "gap_pct": 0.7076956279337446,
+   "nodes": 616,
+   "det": 6.424383944532368
+  },
+  {
+   "time": 8.71538496017456,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 111959.0,
+   "gap_pct": 0.6771217380357175,
+   "nodes": 635,
+   "det": 7.282978779348567
+  },
+  {
+   "time": 9.81028699874878,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 111953.0,
+   "gap_pct": 0.6717263457007716,
+   "nodes": 648,
+   "det": 8.116748077819564
+  },
+  {
+   "time": 10.91608190536499,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 111950.0,
+   "gap_pct": 0.6690286495332985,
+   "nodes": 663,
+   "det": 9.028465585724938
+  },
+  {
+   "time": 12.045269966125488,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 111938.0,
+   "gap_pct": 0.6582378648634066,
+   "nodes": 677,
+   "det": 9.917134134119486
+  },
+  {
+   "time": 13.107625007629395,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 111931.0,
+   "gap_pct": 0.6519432404726364,
+   "nodes": 694,
+   "det": 10.817873715075592
+  },
+  {
+   "time": 14.136198043823242,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 111925.0,
+   "gap_pct": 0.6465478481376904,
+   "nodes": 711,
+   "det": 11.688832530127279
+  },
+  {
+   "time": 15.146154880523682,
+   "type": "sample",
+   "incumbent": 111206.0,
+   "bound": 111921.94756621275,
+   "gap_pct": 0.6438030018279153,
+   "nodes": 748,
+   "det": 12.52741831294823
+  },
+  {
+   "time": 16.148056030273438,
+   "type": "sample",
+   "incumbent": 111846.0,
+   "bound": 111921.0,
+   "gap_pct": 0.06705648838581621,
+   "nodes": 846,
+   "det": 13.423866901791595
+  },
+  {
+   "time": 17.149862051010132,
+   "type": "sample",
+   "incumbent": 111849.99999999996,
+   "bound": 111920.0,
+   "gap_pct": 0.06258381761291344,
+   "nodes": 923,
+   "det": 14.284901038323028
+  },
+  {
+   "time": 18.15619993209839,
+   "type": "sample",
+   "incumbent": 111849.99999999996,
+   "bound": 111918.0,
+   "gap_pct": 0.06079570853825989,
+   "nodes": 1012,
+   "det": 15.144435311004635
+  },
+  {
+   "time": 19.160732984542847,
+   "type": "sample",
+   "incumbent": 111849.99999999996,
+   "bound": 111917.0,
+   "gap_pct": 0.059901654000933106,
+   "nodes": 1100,
+   "det": 15.96055564236714
+  },
+  {
+   "time": 20.164808988571167,
+   "type": "sample",
+   "incumbent": 111849.99999999996,
+   "bound": 111915.94231672164,
+   "gap_pct": 0.0589560274668648,
+   "nodes": 1297,
+   "det": 16.67729066321593
+  },
+  {
+   "time": 21.168007850646973,
+   "type": "sample",
+   "incumbent": 111857.99999999997,
+   "bound": 111912.0,
+   "gap_pct": 0.048275492141848696,
+   "nodes": 1484,
+   "det": 17.412815174140846
+  },
+  {
+   "time": 22.17066788673401,
+   "type": "sample",
+   "incumbent": 111857.99999999997,
+   "bound": 111910.0,
+   "gap_pct": 0.04648751095141082,
+   "nodes": 1717,
+   "det": 18.155062565093125
+  },
+  {
+   "time": 23.17317485809326,
+   "type": "sample",
+   "incumbent": 111857.99999999997,
+   "bound": 111907.0,
+   "gap_pct": 0.043805539165754005,
+   "nodes": 1948,
+   "det": 18.90202559250782
+  },
+  {
+   "time": 24.177703857421875,
+   "type": "sample",
+   "incumbent": 111857.99999999997,
+   "bound": 111905.0,
+   "gap_pct": 0.04201755797531613,
+   "nodes": 2200,
+   "det": 19.633990596759784
+  },
+  {
+   "time": 25.179900884628296,
+   "type": "sample",
+   "incumbent": 111857.99999999997,
+   "bound": 111904.0,
+   "gap_pct": 0.04112356738009719,
+   "nodes": 2454,
+   "det": 20.35595694168458
+  },
+  {
+   "time": 26.189619064331055,
+   "type": "sample",
+   "incumbent": 111864.99999999999,
+   "bound": 111902.0,
+   "gap_pct": 0.03307558217495602,
+   "nodes": 2706,
+   "det": 21.11506667404943
+  },
+  {
+   "time": 27.193111896514893,
+   "type": "sample",
+   "incumbent": 111864.99999999999,
+   "bound": 111901.0,
+   "gap_pct": 0.03218164752157918,
+   "nodes": 2933,
+   "det": 21.864179452095804
+  },
+  {
+   "time": 28.197700023651123,
+   "type": "sample",
+   "incumbent": 111880.99999999996,
+   "bound": 111900.0,
+   "gap_pct": 0.016982329439354012,
+   "nodes": 3175,
+   "det": 22.632051420361147
+  },
+  {
+   "time": 29.198734045028687,
+   "type": "sample",
+   "incumbent": 111880.99999999996,
+   "bound": 111898.0,
+   "gap_pct": 0.01519471581416296,
+   "nodes": 3429,
+   "det": 23.39362169061445
+  },
+  {
+   "time": 30.199612855911255,
+   "type": "sample",
+   "incumbent": 111880.99999999996,
+   "bound": 111896.91020432701,
+   "gap_pct": 0.014220649017307761,
+   "nodes": 3633,
+   "det": 24.072470514357164
+  },
+  {
+   "time": 31.201413869857788,
+   "type": "sample",
+   "incumbent": 111883.99999999994,
+   "bound": 111894.0,
+   "gap_pct": 0.008937828465248127,
+   "nodes": 3873,
+   "det": 24.84788419134674
+  },
+  {
+   "time": 32.20367193222046,
+   "type": "sample",
+   "incumbent": 111883.99999999994,
+   "bound": 111890.0,
+   "gap_pct": 0.005362697079169685,
+   "nodes": 4124,
+   "det": 25.618121971977967
+  }
+ ],
+ "found_at_source": "gurobi callback (MIPSOL runtime)",
+ "found_at_alternatives": {
+  "log_whole_seconds": 30.0
+ },
+ "callback_stats": {
+  "mipsol_calls": 9,
+  "non_improving": 1,
+  "objective_mismatches": 0,
+  "samples": 32,
+  "errors": []
+ },
+ "crosscheck": {
+  "Optimal Found At (log, whole seconds)": 30.0,
+  "MIPSOL Callback Calls": 9,
+  "Non-improving MIPSOL Calls": 1,
+  "Callback/Recomputed Objective Mismatches": 0,
+  "Callback Errors": ""
+ },
+ "metrics": {
+  "n_improvements": 8,
+  "best_found_at": 30.369778871536255,
+  "best_found_det": 24.203701811589966,
+  "best_found_rank": 8,
+  "gap_when_found": 0.010725394158287346,
+  "nodes_when_found": 3668,
+  "phase_when_found": "branch-and-bound",
+  "mechanism_when_found": "node",
+  "found_pct_of_runtime": 92.15441542126499,
+  "optimal_found_at": 30.369778871536255,
+  "proof_time": 2.5855371952056885,
+  "proof_pct": 7.845584578735014,
+  "proof_det": 1.9937892127977328,
+  "proof_pct_det": 7.610611302210887,
+  "first_found_at": 3.582058906555176,
+  "first_found_det": 2.784891198350826,
+  "feasibility_time": 3.582058906555176,
+  "improvement_time": 26.78771996498108,
+  "feasibility_pct": 10.869441820253519,
+  "improvement_pct": 81.28497360101147,
+  "proof_nodes": 694,
+  "proof_nodes_pct": 15.910132966529115
+ },
+ "sec_per_det": 1.2579569561093948,
+ "max_rss_mb": 165.51171875
+}

@@ -1,0 +1,95 @@
+
+Gurobi 13.0.3 (linux64, Python) logging started Sun Nov 15 13:17:22 2026
+
+Set parameter LogToConsole to value 0
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value [censored]
+Set parameter LogFile to value "/nfs/ssd2.0/uu/[censored]/[censored]/runs/Solver_Analysis_Revision/tkp_params/tkp_gurobi_callback/logs/I66__seed8__thr1__tl18000__H0.log"
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Set parameter Threads to value 1
+Set parameter Seed to value 8
+Set parameter TimeLimit to value 18000
+Set parameter MIPGap to value 1e-09
+Set parameter MIPGapAbs to value 1e-09
+Set parameter DisplayInterval to value 1
+Set parameter Heuristics to value 0
+Set parameter SoftMemLimit to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: AMD EPYC 9654 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 192 physical cores, 192 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  18000
+SoftMemLimit  3
+MIPGap  1e-09
+MIPGapAbs  1e-09
+Heuristics  0
+DisplayInterval  1
+LogToConsole  0
+Seed  8
+Threads  1
+
+Academic license [censored] - for non-commercial use only - registered to ah___@uni-hamburg.de
+Optimize a model with 1408 rows, 3774 columns and 42240 nonzeros (Max)
+Model fingerprint: 0x8898cce8
+Model has 3774 linear objective coefficients
+Variable types: 0 continuous, 3774 integer (3774 binary)
+Coefficient statistics:
+  Matrix range     [1e+01, 1e+02]
+  Objective range  [1e+01, 1e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+02, 1e+02]
+
+Presolve removed 17 rows and 480 columns
+Presolve time: 0.09s
+Presolved: 1391 rows, 3294 columns, 31674 nonzeros
+Variable types: 0 continuous, 3294 integer (3290 binary)
+
+Root relaxation: objective 4.371395e+04, 1106 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 43713.9498    0  488          - 43713.9498      -     -    0s
+     0     0 41327.8376    0  532          - 41327.8376      -     -    0s
+     0     0 40395.7624    0  478          - 40395.7624      -     -    0s
+     0     0 40312.0651    0  425          - 40312.0651      -     -    0s
+     0     0 40306.7321    0  446          - 40306.7321      -     -    0s
+     0     0 40303.4308    0  451          - 40303.4308      -     -    0s
+     0     0 40303.4253    0  451          - 40303.4253      -     -    0s
+     0     0 39867.5249    0  401          - 39867.5249      -     -    0s
+     0     0 39780.5345    0  321          - 39780.5345      -     -    0s
+     0     0 39770.3745    0  292          - 39770.3745      -     -    0s
+     0     0 39769.3829    0  308          - 39769.3829      -     -    0s
+     0     0 39659.9397    0  143          - 39659.9397      -     -    0s
+     0     0 39651.5043    0  125          - 39651.5043      -     -    0s
+     0     0 39632.5449    0  121          - 39632.5449      -     -    0s
+     0     0 39632.1745    0  122          - 39632.1745      -     -    0s
+     0     0 39627.0460    0  112          - 39627.0460      -     -    0s
+     0     0 39625.0460    0  112          - 39625.0460      -     -    0s
+     0     0 39625.0460    0  107          - 39625.0460      -     -    0s
+     5     3 39627.0460    1  110          - 39627.0460      -   661    1s
+H  505    46                    39593.000000 39601.0000  0.02%  16.9    1s
+
+Cutting planes:
+  Gomory: 56
+  Cover: 802
+  Clique: 66
+  MIR: 595
+  Knapsack: 128
+  StrongCG: 449
+  Zero half: 3
+  RLT: 94
+  Relax-and-lift: 99
+
+Explored 549 nodes (13785 simplex iterations) in 2.01 seconds (1.76 work units)
+Thread count was 1 (of 192 available processors)
+
+Solution count 1: 39593 
+
+Optimal solution found (tolerance 1.00e-09)
+Best objective 3.959300000000e+04, best bound 3.959300000000e+04, gap 0.0000%
+
+User-callback calls 1773, time in user-callback 0.01 sec
