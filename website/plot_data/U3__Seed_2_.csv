@@ -1,0 +1,78 @@
+=== SUMMARY ===
+Status,OPTIMAL
+Threads,1
+Nodes Explored,1
+Simplex Iterations,3
+Gurobi Final Objective,49020.0
+Calculated Final Objective,49020
+Best Bound,49020.0
+Final Gap (%),0.0
+Runtime,0.009885072708129883
+Wall Time,0.010371081996709108
+Unique Solutions,4
+Deterministic Work Units (Total),0.0032158495144772262
+Seconds per Work Unit,3.0738604725217735
+
+=== KEY PARAMETERS ===
+Problem,tkp
+Objective Sense,max
+Variant,callback
+TimeLimit,18000.0
+Seed,2
+Threads (param),1
+MIPGap,1e-09
+MIPGapAbs,1e-09
+Heuristics,0.05
+MIPFocus,0
+Gurobi Version,13.0.3
+CPU Model,"AMD EPYC 9654 96-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]"
+Model Vars,1000
+Model Constrs,635
+Model Fingerprint,0xade42514
+Script,gurobi_tkp_callback_20261110.py
+Started,2026-11-14T18:46:57
+
+=== PROOF PHASE ANALYSIS ===
+Proven Optimal,Yes
+Optimal Found At,0.00950002670288086
+Best Found At,0.00950002670288086
+Found At Source,gurobi callback (MIPSOL runtime)
+Optimal Found (work units),0.0032146035144772264
+Gap When Optimal Found (%),0.03671970624235006
+Phase When Found,root
+Mechanism When Found,heuristic
+Proof Time,0.00038504600524902344
+Proof Percentage,3.8952268396806637
+Proof Percentage (work units),0.03874559410788965
+Optimal Discovery Rank,4
+Total Solutions Found,4
+Optimal Found % of Runtime,96.10477316031934
+First Solution Found At,0.00039315223693847656
+Feasibility Phase (s),0.00039315223693847656
+Improvement Phase (s),0.009106874465942383
+Feasibility Phase (%),3.9772316152528884
+Improvement Phase (%),92.12754154506645
+Nodes When Optimal Found,0
+Proof Phase Nodes (%),100.0
+Memory Limit (GB),3.0
+Peak Memory (MB),34.00390625
+"Optimal Found At (log, whole seconds)",0.0
+MIPSOL Callback Calls,4
+Non-improving MIPSOL Calls,0
+Callback/Recomputed Objective Mismatches,0
+Callback Errors,
+
+=== SOLUTION DISCOVERY TIMELINE ===
+Time (s),Gurobi Obj,Calculated Obj,Gap (%),Nodes,Phase,Mechanism,Work Units,Source
+0.00039315223693847656,47948.0,47948,,0,root,heuristic,5.3113e-05,callback
+0.008772134780883789,48823.0,48823,0.6738627286319973,0,root,heuristic,0.003202897014477228,callback
+0.009235143661499023,48967.0,48967,0.14499560928788777,0,root,heuristic,0.0032120605144772265,callback
+0.00950002670288086,49020.0,49020,0.03671970624235006,0,root,heuristic,0.0032146035144772264,callback
+
+=== PROGRESS SAMPLES ===
+Time (s),Type,Incumbent,Best Bound,Gap (%),Nodes,Work Units
+0.00039315223693847656,mipsol,47948.0,,,0,5.3113e-05
+0.008772134780883789,mipsol,48823.0,49152.0,0.6738627286319973,0,0.003202897014477228
+0.009121179580688477,sample,48823.0,49152.0,0.6738627286319973,0,0.003202977014477228
+0.009235143661499023,mipsol,48967.0,49038.0,0.14499560928788777,0,0.0032120605144772265
+0.00950002670288086,mipsol,49020.0,49038.0,0.03671970624235006,0,0.0032146035144772264

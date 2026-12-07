@@ -1,0 +1,93 @@
+=== SUMMARY ===
+Status,integer optimal solution
+Threads,1
+Nodes Explored,482
+Simplex Iterations,24480
+CPLEX Final Objective,125346.0
+Calculated Final Objective,125346
+Best Bound,125346.0
+Final Gap (%),0.0
+Runtime,7.471596002578735
+Wall Time,7.471565484069288
+Unique Solutions,8
+Deterministic Time (ticks),8860.989224433899
+Seconds per deterministic tick,0.0008432011159629948
+
+=== KEY PARAMETERS ===
+Problem,tkp
+Objective Sense,max
+Variant,callback
+TimeLimit,18000.0
+Seed,7
+Threads (param),1
+MIPGap,1e-09
+MIPGapAbs,1e-09
+CPLEX mip.display,3
+CPLEX Build,CPLEX Studio (/usw/uu/[censored]/[censored]/ibm/ILOG/CPLEX_Studio2211/cplex/python/3.10/x86-64_linux)
+Callback Contexts,"local,global"
+CPLEX Version,22.1.1.0
+CPU Model,AMD EPYC 9654 96-Core Processor
+Model Vars,6208
+Model Constrs,3712
+Script,cplex_tkp_callback_20261110.py
+Started,2026-11-15T02:08:59
+
+=== PROOF PHASE ANALYSIS ===
+Proven Optimal,Yes
+Optimal Found At,2.0062944889068604
+Best Found At,2.0062944889068604
+Found At Source,cplex log message (arrival time)
+Optimal Found (ticks),2453.16
+Gap When Optimal Found (%),0.13962822906195718
+Phase When Found,root
+Mechanism When Found,heuristic
+Proof Time,5.465301513671875
+Proof Percentage,73.14771183808104
+Proof Percentage (ticks),72.31505492371565
+Optimal Discovery Rank,8
+Total Solutions Found,8
+Optimal Found % of Runtime,26.852288161918963
+First Solution Found At,0.0004096031188964844
+Feasibility Phase (s),0.0004096031188964844
+Improvement Phase (s),2.005884885787964
+Feasibility Phase (%),0.005482136865471775
+Improvement Phase (%),26.846806025053493
+Nodes When Optimal Found,0
+Proof Phase Nodes (%),100.0
+Memory Limit (GB),3.0
+Peak Memory (MB),76.21484375
+"Optimal Found At (printed by CPLEX, 0.01 s)",2.01
+Max |arrival - printed| over incumbents (s),0.004661493301391595
+Optimal Found At (callback),2.109318971633911
+Optimal Found (callback ticks),2546.564916610718
+Callback Context When Found,global_progress
+Callback Calls (local/global),18632/4
+Callback Errors,
+
+=== SOLUTION DISCOVERY TIMELINE ===
+Time (s),Time (h:m:s.ms),CPLEX Obj,Calculated Obj,Gap (%),Nodes,Phase,Mechanism,Ticks,Time Printed (s),Source
+0.0004096031188964844,00:00:00.000,0.0,,,0,root,heuristic,0.18,0.0,cplex log message
+0.1753385066986084,00:00:00.175,122123.0,,18.151153181628356,0,root,heuristic,183.67,0.18,cplex log message
+0.8333399295806885,00:00:00.833,122596.0,,4.120354987112144,0,root,heuristic,1048.99,0.83,cplex log message
+1.15309739112854,00:00:01.153,124827.0,,0.8784354346415474,0,root,heuristic,1444.72,1.15,cplex log message
+1.313525915145874,00:00:01.314,125282.0,,0.44251400839705934,0,root,heuristic,1625.15,1.31,cplex log message
+1.3304853439331055,00:00:01.330,125301.0,,0.42728342152098053,0,root,heuristic,1643.75,1.33,cplex log message
+1.339735746383667,00:00:01.340,125307.0,,0.4224747220825683,0,root,heuristic,1654.91,1.34,cplex log message
+2.0062944889068604,00:00:02.006,125346.0,,0.13962822906195718,0,root,heuristic,2453.16,2.01,cplex log message
+
+=== PROGRESS SAMPLES ===
+Time (s),Type,Incumbent,Best Bound,Gap (%),Nodes,Ticks
+0.0004096031188964844,incumbent,0.0,,,0,0.18
+0.0004820823669433594,sample,0.0,345082.0,,0,0.17760467529296875
+0.1753385066986084,incumbent,122123.0,144289.7328,18.151153181628356,0,183.67
+0.8333399295806885,incumbent,122596.0,127647.3904,4.120354987112144,0,1048.99
+1.15309739112854,incumbent,124827.0,125923.5246,0.8784354346415474,0,1444.72
+1.313525915145874,incumbent,125282.0,125836.3904,0.44251400839705934,0,1625.15
+1.3304853439331055,incumbent,125301.0,125836.3904,0.42728342152098053,0,1643.75
+1.339735746383667,incumbent,125307.0,125836.3904,0.4224747220825683,0,1654.91
+2.0062944889068604,incumbent,125346.0,125521.0184,0.13962822906195718,0,2453.16
+2.109318971633911,sample,125346.0,125521.0183878426,0.13962821936288614,0,2546.564916610718
+3.1157760620117188,sample,125346.0,125515.21525000563,0.13499852408981972,341,4143.348651885986
+4.1157801151275635,sample,125346.0,125514.64875816125,0.1345465815911521,482,5259.695713043213
+6.065572023391724,sample,125346.0,125388.43794727401,0.03385664263240239,482,7381.2723960876465
+7.262935161590576,sample,125346.0,125388.43794727401,0.03385664263240239,482,8667.795280456543

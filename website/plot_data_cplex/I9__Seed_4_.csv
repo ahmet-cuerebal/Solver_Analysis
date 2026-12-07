@@ -1,0 +1,87 @@
+=== SUMMARY ===
+Status,integer optimal solution
+Threads,1
+Nodes Explored,98
+Simplex Iterations,8744
+CPLEX Final Objective,87296.99999999975
+Calculated Final Objective,87297
+Best Bound,87296.99999999975
+Final Gap (%),0.0
+Runtime,1.4326369762420654
+Wall Time,1.4326144601218402
+Unique Solutions,7
+Deterministic Time (ticks),1773.6413011550903
+Seconds per deterministic tick,0.0008077377174905971
+
+=== KEY PARAMETERS ===
+Problem,tkp
+Objective Sense,max
+Variant,callback
+TimeLimit,18000.0
+Seed,4
+Threads (param),1
+MIPGap,1e-09
+MIPGapAbs,1e-09
+CPLEX mip.display,3
+CPLEX Build,CPLEX Studio (/usw/uu/[censored]/[censored]/ibm/ILOG/CPLEX_Studio2211/cplex/python/3.10/x86-64_linux)
+Callback Contexts,"local,global"
+CPLEX Version,22.1.1.0
+CPU Model,AMD EPYC 9654 96-Core Processor
+Model Vars,3721
+Model Constrs,3712
+Script,cplex_tkp_callback_20261110.py
+Started,2026-11-14T18:44:21
+
+=== PROOF PHASE ANALYSIS ===
+Proven Optimal,Yes
+Optimal Found At,1.3850884437561035
+Best Found At,1.3850884437561035
+Found At Source,cplex log message (arrival time)
+Optimal Found (ticks),1692.17
+Gap When Optimal Found (%),0.011734194760417432
+Phase When Found,branch-and-bound
+Mechanism When Found,node
+Proof Time,0.047548532485961914
+Proof Percentage,3.3189519239330227
+Proof Percentage (ticks),4.5934485795990305
+Optimal Discovery Rank,7
+Total Solutions Found,7
+Optimal Found % of Runtime,96.68104807606697
+First Solution Found At,0.0002923011779785156
+Feasibility Phase (s),0.0002923011779785156
+Improvement Phase (s),1.384796142578125
+Feasibility Phase (%),0.02040301784931223
+Improvement Phase (%),96.66064505821767
+Nodes When Optimal Found,60
+Proof Phase Nodes (%),38.775510204081634
+Memory Limit (GB),3.0
+Peak Memory (MB),50.65234375
+"Optimal Found At (printed by CPLEX, 0.01 s)",1.38
+Max |arrival - printed| over incumbents (s),0.005088443756103622
+Optimal Found At (callback),1.3851649761199951
+Optimal Found (callback ticks),1692.1912536621094
+Callback Context When Found,local_progress
+Callback Calls (local/global),7830/5
+Callback Errors,
+
+=== SOLUTION DISCOVERY TIMELINE ===
+Time (s),Time (h:m:s.ms),CPLEX Obj,Calculated Obj,Gap (%),Nodes,Phase,Mechanism,Ticks,Time Printed (s),Source
+0.0002923011779785156,00:00:00.000,0.0,,,0,root,heuristic,0.12,0.0,cplex log message
+0.12390398979187012,00:00:00.124,85108.0,,17.430555999436017,0,root,heuristic,130.45,0.12,cplex log message
+0.39691662788391113,00:00:00.397,86561.0,,1.833757234782406,0,root,heuristic,463.81,0.4,cplex log message
+0.4929525852203369,00:00:00.493,87138.0,,0.4170578851936092,0,root,heuristic,573.65,0.49,cplex log message
+0.611147403717041,00:00:00.611,87293.0,,0.11152486453668363,0,root,heuristic,727.53,0.61,cplex log message
+1.246382236480713,00:00:01.246,87296.0,,0.018450788123160408,0,root,heuristic,1446.02,1.25,cplex log message
+1.3850884437561035,00:00:01.385,87297.0,,0.011734194760417432,60,branch-and-bound,node,1692.17,1.38,cplex log message
+
+=== PROGRESS SAMPLES ===
+Time (s),Type,Incumbent,Best Bound,Gap (%),Nodes,Ticks
+0.0002923011779785156,incumbent,0.0,,,0,0.12
+0.0003490447998046875,sample,0.0,205731.0,,0,0.11534500122070312
+0.12390398979187012,incumbent,85108.0,99942.7976,17.430555999436017,0,130.45
+0.39691662788391113,incumbent,86561.0,88148.3186,1.833757234782406,0,463.81
+0.4929525852203369,incumbent,87138.0,87501.4159,0.4170578851936092,0,573.65
+0.611147403717041,incumbent,87293.0,87390.3534,0.11152486453668363,0,727.53
+1.0339620113372803,sample,87292.99999999977,87339.78013633456,0.05358979108840028,0,1212.1064109802246
+1.246382236480713,incumbent,87296.0,87312.1068,0.018450788123160408,0,1446.02
+1.3850884437561035,incumbent,87297.0,87307.2436,0.011734194760417432,60,1692.17

@@ -1,0 +1,94 @@
+=== SUMMARY ===
+Status,integer optimal solution
+Threads,1
+Nodes Explored,930
+Simplex Iterations,24056
+CPLEX Final Objective,103746.99999999916
+Calculated Final Objective,103747
+Best Bound,103746.99999999914
+Final Gap (%),0.0
+Runtime,6.221047878265381
+Wall Time,6.22102447389625
+Unique Solutions,9
+Deterministic Time (ticks),8891.188223838806
+Seconds per deterministic tick,0.0006996868946701275
+
+=== KEY PARAMETERS ===
+Problem,tkp
+Objective Sense,max
+Variant,callback
+TimeLimit,18000.0
+Seed,6
+Threads (param),1
+MIPGap,1e-09
+MIPGapAbs,1e-09
+CPLEX mip.display,3
+CPLEX Build,CPLEX Studio (/usw/uu/[censored]/[censored]/ibm/ILOG/CPLEX_Studio2211/cplex/python/3.10/x86-64_linux)
+Callback Contexts,"local,global"
+CPLEX Version,22.1.1.0
+CPU Model,AMD EPYC 9654 96-Core Processor
+Model Vars,5153
+Model Constrs,3072
+Script,cplex_tkp_callback_20261110.py
+Started,2026-11-14T22:02:58
+
+=== PROOF PHASE ANALYSIS ===
+Proven Optimal,Yes
+Optimal Found At,6.220039129257202
+Best Found At,6.220039129257202
+Found At Source,cplex log message (arrival time)
+Optimal Found (ticks),8886.34
+Gap When Optimal Found (%),0.0007911554069046114
+Phase When Found,branch-and-bound
+Mechanism When Found,node
+Proof Time,0.001008749008178711
+Proof Percentage,0.016215097969314796
+Proof Percentage (ticks),0.05452841303940776
+Optimal Discovery Rank,9
+Total Solutions Found,9
+Optimal Found % of Runtime,99.98378490203069
+First Solution Found At,0.0004322528839111328
+Feasibility Phase (s),0.0004322528839111328
+Improvement Phase (s),6.219606876373291
+Feasibility Phase (%),0.0069482327152842645
+Improvement Phase (%),99.9768366693154
+Nodes When Optimal Found,929
+Proof Phase Nodes (%),0.10752688172043011
+Memory Limit (GB),3.0
+Peak Memory (MB),67.99609375
+"Optimal Found At (printed by CPLEX, 0.01 s)",6.22
+Max |arrival - printed| over incumbents (s),0.004016513824462886
+Optimal Found At (callback),6.220116853713989
+Optimal Found (callback ticks),8890.53262424469
+Callback Context When Found,global_progress
+Callback Calls (local/global),10270/6
+Callback Errors,
+
+=== SOLUTION DISCOVERY TIMELINE ===
+Time (s),Time (h:m:s.ms),CPLEX Obj,Calculated Obj,Gap (%),Nodes,Phase,Mechanism,Ticks,Time Printed (s),Source
+0.0004322528839111328,00:00:00.000,0.0,,,0,root,heuristic,0.15,0.0,cplex log message
+0.14318156242370605,00:00:00.143,101202.0,,17.72862650935752,0,root,heuristic,149.64,0.14,cplex log message
+0.7287418842315674,00:00:00.729,101769.0,,3.208061099155937,0,root,heuristic,926.7,0.73,cplex log message
+0.8787021636962891,00:00:00.879,103252.0,,0.9780938868012312,0,root,heuristic,1115.76,0.88,cplex log message
+1.211266279220581,00:00:01.211,103696.0,,0.22478658771794618,0,root,heuristic,1506.47,1.21,cplex log message
+1.2179291248321533,00:00:01.218,103729.0,,0.19290140654976087,0,root,heuristic,1514.3,1.22,cplex log message
+1.4462239742279053,00:00:01.446,103733.0,,0.15918058862656762,0,root,heuristic,1808.92,1.45,cplex log message
+6.18699312210083,00:00:06.187,103745.0,,0.005397850498824831,914,branch-and-bound,node,8835.44,6.19,cplex log message
+6.220039129257202,00:00:06.220,103747.0,,0.0007911554069046114,929,branch-and-bound,node,8886.34,6.22,cplex log message
+
+=== PROGRESS SAMPLES ===
+Time (s),Type,Incumbent,Best Bound,Gap (%),Nodes,Ticks
+0.0004322528839111328,incumbent,0.0,,,0,0.15
+0.0004889965057373047,sample,0.0,284808.0,,0,0.14753150939941406
+0.14318156242370605,incumbent,101202.0,119143.7246,17.72862650935752,0,149.64
+0.7287418842315674,incumbent,101769.0,105033.8117,3.208061099155937,0,926.7
+0.8787021636962891,incumbent,103252.0,104261.9015,0.9780938868012312,0,1115.76
+1.211266279220581,incumbent,103696.0,103929.0947,0.22478658771794618,0,1506.47
+1.2179291248321533,incumbent,103729.0,103929.0947,0.19290140654976087,0,1514.3
+1.4462239742279053,incumbent,103733.0,103898.1228,0.15918058862656762,0,1808.92
+1.4728868007659912,sample,103732.99999999988,103898.12277859625,0.1591805679931856,0,1828.6054496765137
+2.4773218631744385,sample,103732.99999999988,103876.83707248786,0.13866086249118303,404,3423.949489593506
+4.345928907394409,sample,103732.99999999987,103806.06893220516,0.07043942834516806,459,5489.737072944641
+5.350657939910889,sample,103732.99999999987,103783.89300033572,0.04906153329784607,653,7456.704565048218
+6.18699312210083,incumbent,103745.0,103750.6,0.005397850498824831,914,8835.44
+6.220039129257202,incumbent,103747.0,103747.8208,0.0007911554069046114,929,8886.34

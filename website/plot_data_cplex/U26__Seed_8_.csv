@@ -1,0 +1,91 @@
+=== SUMMARY ===
+Status,integer optimal solution
+Threads,1
+Nodes Explored,1113
+Simplex Iterations,13037
+CPLEX Final Objective,41167.99999999971
+Calculated Final Objective,41168
+Best Bound,41167.99999999971
+Final Gap (%),0.0
+Runtime,1.4809670448303223
+Wall Time,1.4809398469515145
+Unique Solutions,9
+Deterministic Time (ticks),1934.0062551498413
+Seconds per deterministic tick,0.0007657509074165745
+
+=== KEY PARAMETERS ===
+Problem,tkp
+Objective Sense,max
+Variant,callback
+TimeLimit,18000.0
+Seed,8
+Threads (param),1
+MIPGap,1e-09
+MIPGapAbs,1e-09
+CPLEX mip.display,3
+CPLEX Build,CPLEX Studio (/usw/uu/[censored]/[censored]/ibm/ILOG/CPLEX_Studio2211/cplex/python/3.10/x86-64_linux)
+Callback Contexts,"local,global"
+CPLEX Version,22.1.1.0
+CPU Model,AMD EPYC 9654 96-Core Processor
+Model Vars,1000
+Model Constrs,638
+Script,cplex_tkp_callback_20261110.py
+Started,2026-11-14T19:07:32
+
+=== PROOF PHASE ANALYSIS ===
+Proven Optimal,Yes
+Optimal Found At,1.4780731201171875
+Best Found At,1.4780731201171875
+Found At Source,cplex log message (arrival time)
+Optimal Found (ticks),1930.43
+Gap When Optimal Found (%),0.009469247959582067
+Phase When Found,branch-and-bound
+Mechanism When Found,node
+Proof Time,0.0028939247131347656
+Proof Percentage,0.19540777245764634
+Proof Percentage (ticks),0.18491435280100305
+Optimal Discovery Rank,9
+Total Solutions Found,9
+Optimal Found % of Runtime,99.80459222754236
+First Solution Found At,0.0003407001495361328
+Feasibility Phase (s),0.0003407001495361328
+Improvement Phase (s),1.4777324199676514
+Feasibility Phase (%),0.02300524854522793
+Improvement Phase (%),99.78158697899713
+Nodes When Optimal Found,1104
+Proof Phase Nodes (%),0.8086253369272237
+Memory Limit (GB),3.0
+Peak Memory (MB),43.9140625
+"Optimal Found At (printed by CPLEX, 0.01 s)",1.48
+Max |arrival - printed| over incumbents (s),0.003771009445190432
+Optimal Found At (callback),1.478132963180542
+Optimal Found (callback ticks),1930.4378662109375
+Callback Context When Found,local_progress
+Callback Calls (local/global),5716/7
+Callback Errors,
+
+=== SOLUTION DISCOVERY TIMELINE ===
+Time (s),Time (h:m:s.ms),CPLEX Obj,Calculated Obj,Gap (%),Nodes,Phase,Mechanism,Ticks,Time Printed (s),Source
+0.0003407001495361328,00:00:00.000,0.0,,,0,root,heuristic,0.03,0.0,cplex log message
+0.03690052032470703,00:00:00.037,949.0,,5189.884088514225,0,root,heuristic,16.0,0.04,cplex log message
+0.03822612762451172,00:00:00.038,40776.0,,2.8731393466745123,0,root,heuristic,17.69,0.04,cplex log message
+0.07804250717163086,00:00:00.078,40989.0,,0.7645529288345585,0,root,heuristic,64.71,0.08,cplex log message
+0.14820480346679688,00:00:00.148,41103.0,,0.29247427195095405,0,root,heuristic,145.42,0.15,cplex log message
+0.16910576820373535,00:00:00.169,41153.0,,0.1706210968823674,0,root,heuristic,175.83,0.17,cplex log message
+0.17272210121154785,00:00:00.173,41164.0,,0.14385312408901138,0,root,heuristic,178.65,0.17,cplex log message
+0.18622899055480957,00:00:00.186,41167.0,,0.13655525056477436,0,root,heuristic,192.25,0.19,cplex log message
+1.4780731201171875,00:00:01.478,41168.0,,0.009469247959582067,1104,branch-and-bound,node,1930.43,1.48,cplex log message
+
+=== PROGRESS SAMPLES ===
+Time (s),Type,Incumbent,Best Bound,Gap (%),Nodes,Ticks
+0.0003407001495361328,incumbent,0.0,,,0,0.03
+0.00040984153747558594,sample,0.0,50201.0,,0,0.029638290405273438
+0.03690052032470703,incumbent,949.0,50201.0,5189.884088514225,0,16.0
+0.03822612762451172,incumbent,40776.0,41947.5513,2.8731393466745123,0,17.69
+0.07804250717163086,incumbent,40989.0,41302.3826,0.7645529288345585,0,64.71
+0.14820480346679688,incumbent,41103.0,41223.2157,0.29247427195095405,0,145.42
+0.16910576820373535,incumbent,41153.0,41223.2157,0.1706210968823674,0,175.83
+0.17272210121154785,incumbent,41164.0,41223.2157,0.14385312408901138,0,178.65
+0.18622899055480957,incumbent,41167.0,41223.2157,0.13655525056477436,0,192.25
+1.1700098514556885,sample,41167.0000000015,41191.05798330031,0.05843997206210541,1066,1542.9056587219238
+1.4780731201171875,incumbent,41168.0,41171.8983,0.009469247959582067,1104,1930.43
