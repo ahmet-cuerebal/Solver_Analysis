@@ -31,5 +31,3 @@ Each run is named `<instance>__seed<s>__thr1__tl18000` (parameter study: plus `_
 
 * `.json`: summary, parameters, proof-phase analysis, solution timeline and progress samples
 * `logs/<run>.log`: the solver log
-
-The Gurobi licence number and the cluster user name in file paths are replaced by `[censored]`.
