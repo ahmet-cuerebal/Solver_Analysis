@@ -29,5 +29,5 @@ and counts like a time-limit run (status "memory limit exceeded").
 
 Each run is named `<instance>__seed<s>__thr1__tl18000` (parameter study: plus `__H0`, `__H0.5`, `__MF2` or `__MF3`):
 
-* `.json`: summary, parameters, proof-phase analysis, solution timeline and progress samples
+* `json/<run>.json`: summary, parameters, proof-phase analysis, solution timeline and progress samples
 * `logs/<run>.log`: the solver log
